@@ -1,0 +1,6 @@
+{
+  "name": "BOOKORA",
+  "description": "BOOKORA – Your Digital Library for discovering, reading, downloading, and organizing PDF books.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

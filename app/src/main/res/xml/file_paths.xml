@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="library_books" path="library_books/" />
+    <files-path name="offline_downloads" path="offline_downloads/" />
+    <cache-path name="pdf_cache" path="pdf_cache/" />
+</paths>
